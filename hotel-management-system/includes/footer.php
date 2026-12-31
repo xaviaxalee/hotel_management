@@ -1,0 +1,1 @@
+</div><footer class="app-footer">© <?=date('Y')?> <?=e(APP_NAME)?> <span>Hotel operations, made simpler.</span></footer></main></div><script src="assets/js/bootstrap.bundle.min.js"></script><script src="assets/js/app.js"></script></body></html>

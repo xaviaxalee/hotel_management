@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SECURITY ALERT - SITE HACKED</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 50px;
+            background-color: black;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+        }
+        .warning {
+            max-width: 800px;
+            margin: 100px auto;
+            padding: 40px;
+            border: 5px solid red;
+            background-color: #1a0000;
+            animation: blink 1s linear infinite;
+        }
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        h1 {
+            color: red;
+            font-size: 48px;
+            margin-bottom: 20px;
+            animation: blinkText 0.5s linear infinite;
+            text-shadow: 0 0 10px red;
+        }
+        @keyframes blinkText {
+            0% { opacity: 1; text-shadow: 0 0 10px red; }
+            50% { opacity: 0.5; text-shadow: 0 0 20px red; }
+            100% { opacity: 1; text-shadow: 0 0 10px red; }
+        }
+        .hazard {
+            font-size: 80px;
+            display: inline-block;
+            animation: shake 0.5s ease-in-out infinite;
+        }
+        @keyframes shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(15deg); }
+            75% { transform: rotate(-15deg); }
+        }
+        p {
+            color: red;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+        .code {
+            color: #ff6666;
+            font-size: 18px;
+            margin-top: 30px;
+            font-family: monospace;
+            border-top: 1px solid red;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class='warning'>
+        <div class='hazard'>⚠️ ☠️ ⚠️</div>
+        <h1>!!! SITE HACKED !!!</h1>
+        <div class='hazard'>🔴 💀 🔴</div>
+        <p>SECURITY BREACH DETECTED<br>
+        THIS WEBSITE HAS BEEN COMPROMISED</p>
+        <div class='code'>[ ACCESS DENIED ] [ SYSTEM LOCKED ]</div>
+    </div>
+</body>
+</html>

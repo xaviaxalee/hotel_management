@@ -1,0 +1,258 @@
+2026-03-15 13:37:09 - TO: johndoe@gmail.com - SUBJECT: Booking Confirmation - Grand Hotel #BK202603155911
+HEADERS: MIME-Version: 1.0
+Content-type:text/html;charset=UTF-8
+From: Grand Hotel <noreply@grandhotel.com>
+Reply-To: reservations@grandhotel.com
+
+MESSAGE: 
+        
+        
+        
+            
+                body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: #fe0000; color: white; padding: 20px; text-align: center; border-radius: 5px 5px 0 0; }
+                .content { padding: 30px; background: #f9f9f9; }
+                .booking-details { background: white; padding: 20px; border-radius: 5px; margin: 20px 0; }
+                .detail-row { display: flex; justify-content: space-between; margin-bottom: 10px; }
+                .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
+                .button { background: #fe0000; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 20px; }
+                .info-box { background: #e7f3ff; border: 1px solid #b8daff; color: #004085; padding: 15px; border-radius: 5px; margin: 20px 0; }
+            
+        
+        
+            
+                
+                    Grand Hotel
+                    Booking Confirmation
+                
+                
+                
+                    Thank you for choosing Grand Hotel!
+                    Dear john doe,
+                    Your booking has been confirmed. Below are your booking details:
+                    
+                    
+                        Booking Reference: #BK202603155911
+                        
+                        
+                            Room: Pool View Room
+                        
+                        
+                        
+                            Check-in: March 17, 2026 (2:00 PM)
+                            Check-out: March 18, 2026 (11:00 AM)
+                        
+                        
+                        
+                            Nights: 1
+                            Guests: 2 Adult(s)
+                        
+                        
+                        
+                            Room Rate: $229.00/night
+                            Total Amount: $251.90
+                        
+                    
+                    
+                    
+                        Important Information:
+                        
+                            Please bring a valid ID for check-in
+                            Check-in time: 2:00 PM
+                            Check-out time: 11:00 AM
+                            Free WiFi is available throughout the hotel
+                        
+                    
+                    
+                    
+                    
+                    
+                        View My Bookings
+                    
+                    
+                    If you have any questions, please contact us at reservations@grandhotel.com or call +1 234 567 890.
+                
+                
+                
+                    &copy; 2026 Grand Hotel. All rights reserved.
+                    123 Hotel Street, City | Tel: +1 234 567 890
+                    This is an automated message, please do not reply directly.
+                
+            
+        
+        
+        
+--------------------------------------------------------------------------------
+2026-03-17 10:49:38 - TO: smithandre@gmail.com - SUBJECT: Booking Confirmation - Grand Hotel #BK202603174995
+HEADERS: MIME-Version: 1.0
+Content-type:text/html;charset=UTF-8
+From: Grand Hotel <noreply@grandhotel.com>
+Reply-To: reservations@grandhotel.com
+
+MESSAGE: 
+        
+        
+        
+            
+                body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: #fe0000; color: white; padding: 20px; text-align: center; border-radius: 5px 5px 0 0; }
+                .content { padding: 30px; background: #f9f9f9; }
+                .booking-details { background: white; padding: 20px; border-radius: 5px; margin: 20px 0; }
+                .detail-row { display: flex; justify-content: space-between; margin-bottom: 10px; }
+                .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
+                .button { background: #fe0000; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 20px; }
+                .info-box { background: #e7f3ff; border: 1px solid #b8daff; color: #004085; padding: 15px; border-radius: 5px; margin: 20px 0; }
+            
+        
+        
+            
+                
+                    Grand Hotel
+                    Booking Confirmation
+                
+                
+                
+                    Thank you for choosing Grand Hotel!
+                    Dear Andre Smith,
+                    Your booking has been confirmed. Below are your booking details:
+                    
+                    
+                        Booking Reference: #BK202603174995
+                        
+                        
+                            Room: Standard Room
+                        
+                        
+                        
+                            Check-in: March 18, 2026 (2:00 PM)
+                            Check-out: March 20, 2026 (11:00 AM)
+                        
+                        
+                        
+                            Nights: 2
+                            Guests: 2 Adult(s)
+                        
+                        
+                        
+                            Room Rate: $129.00/night
+                            Total Amount: $283.80
+                        
+                    
+                    
+                    
+                        Important Information:
+                        
+                            Please bring a valid ID for check-in
+                            Check-in time: 2:00 PM
+                            Check-out time: 11:00 AM
+                            Free WiFi is available throughout the hotel
+                        
+                    
+                    
+                    
+                    
+                    
+                        View My Bookings
+                    
+                    
+                    If you have any questions, please contact us at reservations@grandhotel.com or call +1 234 567 890.
+                
+                
+                
+                    &copy; 2026 Grand Hotel. All rights reserved.
+                    123 Hotel Street, City | Tel: +1 234 567 890
+                    This is an automated message, please do not reply directly.
+                
+            
+        
+        
+        
+--------------------------------------------------------------------------------
+2026-04-23 18:33:22 - TO: jimcurry@mail.com - SUBJECT: Booking Confirmation - Grand Hotel #BK202604233531
+HEADERS: MIME-Version: 1.0
+Content-type:text/html;charset=UTF-8
+From: Grand Hotel <noreply@grandhotel.com>
+Reply-To: reservations@grandhotel.com
+
+MESSAGE: 
+        
+        
+        
+            
+                body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+                .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+                .header { background: #fe0000; color: white; padding: 20px; text-align: center; border-radius: 5px 5px 0 0; }
+                .content { padding: 30px; background: #f9f9f9; }
+                .booking-details { background: white; padding: 20px; border-radius: 5px; margin: 20px 0; }
+                .detail-row { display: flex; justify-content: space-between; margin-bottom: 10px; }
+                .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
+                .button { background: #fe0000; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 20px; }
+                .info-box { background: #e7f3ff; border: 1px solid #b8daff; color: #004085; padding: 15px; border-radius: 5px; margin: 20px 0; }
+            
+        
+        
+            
+                
+                    Grand Hotel
+                    Booking Confirmation
+                
+                
+                
+                    Thank you for choosing Grand Hotel!
+                    Dear Jim Curry,
+                    Your booking has been confirmed. Below are your booking details:
+                    
+                    
+                        Booking Reference: #BK202604233531
+                        
+                        
+                            Room: Pool View Room
+                        
+                        
+                        
+                            Check-in: April 27, 2026 (2:00 PM)
+                            Check-out: April 30, 2026 (11:00 AM)
+                        
+                        
+                        
+                            Nights: 3
+                            Guests: 2 Adult(s)
+                        
+                        
+                        
+                            Room Rate: $229.00/night
+                            Total Amount: $755.70
+                        
+                    
+                    
+                    
+                        Important Information:
+                        
+                            Please bring a valid ID for check-in
+                            Check-in time: 2:00 PM
+                            Check-out time: 11:00 AM
+                            Free WiFi is available throughout the hotel
+                        
+                    
+                    
+                    
+                    
+                    
+                        View My Bookings
+                    
+                    
+                    If you have any questions, please contact us at reservations@grandhotel.com or call +1 234 567 890.
+                
+                
+                
+                    &copy; 2026 Grand Hotel. All rights reserved.
+                    123 Hotel Street, City | Tel: +1 234 567 890
+                    This is an automated message, please do not reply directly.
+                
+            
+        
+        
+        
+--------------------------------------------------------------------------------

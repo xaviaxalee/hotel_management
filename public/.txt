@@ -1,0 +1,23 @@
+# Maintenance mode with 503 Service Unavailable
+RewriteEngine On
+
+# Set maintenance flag (set to 1 for maintenance mode)
+SetEnvIf Request_URI ".*" maintenance_mode=1
+
+# Allow maintenance page and assets
+SetEnvIf Request_URI "^/maintenance\.html$" !maintenance_mode
+SetEnvIf Request_URI "^/css/" !maintenance_mode
+SetEnvIf Request_URI "^/images/" !maintenance_mode
+SetEnvIf Request_URI "^/js/" !maintenance_mode
+
+# Allow specific IPs (replace with your IPs)
+SetEnvIf Remote_Addr "123\.456\.789\.000" !maintenance_mode
+SetEnvIf Remote_Addr "987\.654\.321\.000" !maintenance_mode
+
+# Redirect to maintenance page with 503 status
+RewriteCond %{ENV:maintenance_mode} =1
+RewriteCond %{REQUEST_URI} !^/maintenance\.html$
+RewriteRule ^(.*)$ /maintenance.html [R=503,L]
+
+# Send proper 503 header
+Header set Retry-After "3600"
